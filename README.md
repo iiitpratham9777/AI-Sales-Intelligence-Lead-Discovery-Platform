@@ -4,16 +4,16 @@ An evidence-first autonomous company intelligence agent that turns a company dom
 
 ## Feature set
 
-1. **ICP Match** — configure target industries, company sizes, locations and roles; every account receives an ICP fit score and reasons.
-2. **Lead-to-Revenue Prioritization** — combines ICP fit, buying intent, estimated deal value and sales effort into a revenue-priority score.
-3. **Account Expansion Finder** — extracts departments, locations and decision-makers to surface expansion/upsell/cross-sell opportunities.
-4. **Sales Territory & Market Gap Analysis** — groups the run by location + industry and flags under-covered segments.
-5. **Lead-to-Outcome Feedback Loop** — imports CRM outcomes from JSON/CSV and learns which observed signals correlate with qualified/won outcomes.
-6. **AI Lead Scoring** — evidence-grounded enrichment plus deterministic scoring; every score has an explanation.
-7. **Buying-Intent Signals** — detects hiring, expansion, product launches, funding and growth signals from crawled public website evidence.
-8. **Personalized Outreach Drafts** — generates human-review email and LinkedIn drafts from the enriched account and intent evidence. It does not auto-send.
-9. **Data Confidence & Freshness** — each evidence/contact record has source and checked timestamp; account output exposes freshness metadata.
-10. **Duplicate Detection + CRM Sync** — exact/fuzzy duplicate suggestions plus HubSpot/Salesforce adapters. CRM writes are approval-gated and previewed before sync.
+1. ICP Match — configure target industries, company sizes, locations and roles; every account receives an ICP fit score and reasons.
+2. Lead-to-Revenue Prioritization — combines ICP fit, buying intent, estimated deal value and sales effort into a revenue-priority score.
+3. Account Expansion Finder — extracts departments, locations and decision-makers to surface expansion/upsell/cross-sell opportunities.
+4. Sales Territory & Market Gap Analysis — groups the run by location + industry and flags under-covered segments.
+5. Lead-to-Outcome Feedback Loop — imports CRM outcomes from JSON/CSV and learns which observed signals correlate with qualified/won outcomes.
+6. AI Lead Scoring — evidence-grounded enrichment plus deterministic scoring; every score has an explanation.
+7. Buying-Intent Signals — detects hiring, expansion, product launches, funding and growth signals from crawled public website evidence.
+8. Personalized Outreach Drafts — generates human-review email and LinkedIn drafts from the enriched account and intent evidence. It does not auto-send.
+9. Data Confidence & Freshness — each evidence/contact record has source and checked timestamp; account output exposes freshness metadata.
+10. Duplicate Detection + CRM Sync — exact/fuzzy duplicate suggestions plus HubSpot/Salesforce adapters. CRM writes are approval-gated and previewed before sync.
 
 ## Architecture
 
@@ -131,7 +131,7 @@ SALESFORCE_ACCESS_TOKEN=...
 SALESFORCE_INSTANCE_URL=https://your-instance.my.salesforce.com
 ```
 
-**Safety:** CRM sync is never automatic. The output contains a conflict/approval preview and the write path requires `--approve-crm-sync`.
+Safety:CRM sync is never automatic. The output contains a conflict/approval preview and the write path requires `--approve-crm-sync`.
 
 ## Output
 
@@ -158,7 +158,7 @@ SALESFORCE_INSTANCE_URL=https://your-instance.my.salesforce.com
 - Crawling is same-domain and rate-limited.
 - Mock mode makes the architecture reviewable without API credentials.
 
-## Advanced Sales Intelligence Layer — Features 11–20
+## Advanced Sales Intelligence Layer 
 
 This release adds a deterministic multi-agent orchestration layer and ten additional capabilities:
 
@@ -184,18 +184,18 @@ The output now includes `advanced_intelligence`, `approval_plan`, `campaign_anal
 These are intentionally evidence-based heuristics. Accuracy/precision/recall should only be reported after adding labelled business-ground-truth data.
 
 
-## Innovative Intelligence Layer (Features 21-30)
+## Innovative Intelligence Layer Features
 
-21. **Lead Digital Twin** — maintains a versioned company snapshot and signal history.
-22. **Why-Now Opportunity Detector** — ranks actionable buying triggers with evidence.
-23. **Relationship Knowledge Graph** — connects companies, people, technologies and competitors.
-24. **Autonomous Self-Correcting Research Loop** — repeats research until confidence/contradiction criteria are satisfied.
-25. **What-If Sales Simulator** — estimates the impact of changing ICP/market filters using supplied lead data.
-26. **Warm Introduction Finder (data-ready)** — graph relationships can be queried for shared-company/relationship paths; use only authorized/public data.
-27. **Sales Strategy Agent (data-ready)** — combines ICP, intent, why-now and decision-maker signals into an actionable playbook.
-28. **Evidence Chain / Citation Engine (data-ready)** — every research claim can carry source/evidence metadata and confidence.
-29. **Opportunity Prediction Interface (data-ready)** — exposes scores/features for a future calibrated prediction model.
-30. **AI Sales Copilot (data-ready)** — orchestrates research, scoring, strategy and human approval into one workflow.
+21. Lead Digital Twin — maintains a versioned company snapshot and signal history.
+22. Why-Now Opportunity Detector — ranks actionable buying triggers with evidence.
+23. Relationship Knowledge Graph — connects companies, people, technologies and competitors.
+24. Autonomous Self-Correcting Research Loop — repeats research until confidence/contradiction criteria are satisfied.
+25. What-If Sales Simulator — estimates the impact of changing ICP/market filters using supplied lead data.
+26. Warm Introduction Finder (data-ready) — graph relationships can be queried for shared-company/relationship paths; use only authorized/public data.
+27. Sales Strategy Agent (data-ready) — combines ICP, intent, why-now and decision-maker signals into an actionable playbook.
+28. Evidence Chain / Citation Engine (data-ready) — every research claim can carry source/evidence metadata and confidence.
+29. Opportunity Prediction Interface (data-ready) — exposes scores/features for a future calibrated prediction model.
+30. AI Sales Copilot (data-ready) — orchestrates research, scoring, strategy and human approval into one workflow.
 
 ### Safety
 External side effects remain approval-gated. The innovative modules do not send messages, modify CRM records, or access private data by themselves.
