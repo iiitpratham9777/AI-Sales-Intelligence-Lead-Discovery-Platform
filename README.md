@@ -199,3 +199,57 @@ These are intentionally evidence-based heuristics. Accuracy/precision/recall sho
 
 ### Safety
 External side effects remain approval-gated. The innovative modules do not send messages, modify CRM records, or access private data by themselves.
+
+
+Output is:
+
+
+PS C:\Users\Asus\Downloads\Lead_Enrichment_Agent_Enhanced_30_Features> 
+PS C:\Users\Asus\Downloads\Lead_Enrichment_Agent_Enhanced_30_Features> cd C:\Users\Asus\Downloads\Lead_Enrichment_Agent_Enhanced_30_Features\Lead_Enrichment_Agent-main
+>> .\.venv\Scripts\python.exe run.py --domains postman.com supabase.com --mock --icp icp.example.json --campaign-outcomes campaign.outcomes.example.json --approval-report
+{"headless": true, "event": "browser_started", "timestamp": "2026-12-22T17:28:41.075813Z", "level": "info"}
+{"event": "browser_stopped", "timestamp": "2026-12-22T17:29:37.560592Z", "level": "info"}
+
+========================================================================
+Lead Enrichment & Revenue Intelligence Agent
+========================================================================
+Run ID: f22141defc8c
+Domains: 2
+Successful: 2 | Partial: 0 | Failed: 0
+Duplicates: 0 | ICP: True | Feedback observations: 0
+
+[SUCCESS] postman.com — [Source: https://www.postman.com/]
+  ICP: 100.0 | Revenue priority: 100.0 | Confidence: 0.90
+  Intent: hiring, product_launch, funding, growth
+  Expansion opportunities: 2
+
+[SUCCESS] supabase.com — [Source: https://supabase.com/]
+  ICP: 75.0 | Revenue priority: 100.0 | Confidence: 0.80
+  Intent: product_launch, funding, growth
+  Expansion opportunities: 5
+
+CRM preview records: 2
+Output: C:\Users\Asus\Downloads\Lead_Enrichment_Agent_Enhanced_30_Features\Lead_Enrichment_Agent-main\outputs\output.json
+PS C:\Users\Asus\Downloads\Lead_Enrichment_Agent_Enhanced_30_Features\Lead_Enrichment_Agent-main> .\.venv\Scripts\python.exe run.py --domains example.com yourcompany.com --mock --approval-report
+{"headless": true, "event": "browser_started", "timestamp": "2026-12-22T17:31:13.538790Z", "level": "info"}
+{"event": "browser_stopped", "timestamp": "2026-12-22T17:31:15.433938Z", "level": "info"}
+
+========================================================================
+Lead Enrichment & Revenue Intelligence Agent
+========================================================================
+Run ID: 9d8a545933c1
+Domains: 2
+Successful: 1 | Partial: 0 | Failed: 1
+Duplicates: 0 | ICP: False | Feedback observations: 0
+
+[SUCCESS] example.com — [Source: https://example.com/]
+  ICP: 0.0 | Revenue priority: 10.0 | Confidence: 0.41
+  Intent: none
+  Expansion opportunities: 0
+
+[FAILED] yourcompany.com — Yourcompany
+  ICP: 0.0 | Revenue priority: 10.0 | Confidence: 0.00
+  Intent: none
+  Expansion opportunities: 0
+
+CRM preview records: 2
