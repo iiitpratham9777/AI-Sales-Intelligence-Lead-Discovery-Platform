@@ -1,0 +1,4 @@
+[
+  {"domain":"example.com","sent":true,"opened":true,"replied":true,"qualified":true,"won":false},
+  {"domain":"acme.com","sent":true,"opened":true,"replied":false,"qualified":false,"won":false}
+]

@@ -1,0 +1,21 @@
+{
+  "industries": [
+    "saas",
+    "fintech",
+    "technology"
+  ],
+  "company_sizes": [
+    "mid-market",
+    "enterprise"
+  ],
+  "locations": [
+    "united states",
+    "india"
+  ],
+  "roles": [
+    "ceo",
+    "cto",
+    "vp sales"
+  ],
+  "min_score": 60
+}

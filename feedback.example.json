@@ -1,0 +1,17 @@
+[
+  {
+    "domain": "example.com",
+    "status": "won",
+    "signals": [
+      "hiring",
+      "expansion"
+    ]
+  },
+  {
+    "domain": "example.org",
+    "status": "qualified",
+    "signals": [
+      "growth"
+    ]
+  }
+]
